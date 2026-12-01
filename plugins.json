@@ -300,6 +300,31 @@
     "theme": false
   },
   {
+    "id": "plugin-kubernetes",
+    "name": "Kubernetes",
+    "author": "Musiker15",
+    "description": "Pods of the cluster kubectl reaches on an SSH host or this computer: status, logs, a shell in any container, and deleting a pod.",
+    "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/kubernetes",
+    "version": "0.1.0",
+    "hash": "afc596a3d4c2e1cf6db68bb16f2f013326573233c92f8b4cba39361ac1dc2f91",
+    "permissions": [
+      "host:exec",
+      "sessions:read",
+      "sessions:write",
+      "terminal:write",
+      "right-panel",
+      "ui"
+    ],
+    "minAppVersion": "0.76.0",
+    "tags": [
+      "containers",
+      "kubernetes",
+      "devops"
+    ],
+    "icon": "lucide:ship-wheel",
+    "theme": false
+  },
+  {
     "id": "mocha-dusk",
     "name": "Mocha Dusk",
     "author": "reyo",
