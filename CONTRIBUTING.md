@@ -1,5 +1,7 @@
 # Contributing to the Voltius Marketplace
 
+Everyone taking part in this project is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). To report a malicious plugin or snippet, or a security problem, see [SECURITY.md](SECURITY.md) instead of opening a public issue.
+
 This repo hosts two catalogues: plugins (`plugins.json`, below) and snippets
 (`snippets.json`, see [Contributing snippets](#contributing-snippets)). They have
 different trust models — read whichever section matches what you're submitting.
