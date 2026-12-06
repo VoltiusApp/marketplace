@@ -174,6 +174,28 @@
     "theme": false
   },
   {
+    "id": "plugin-kubernetes",
+    "name": "Kubernetes",
+    "author": "Voltius",
+    "description": "Pods of the cluster kubectl reaches on an SSH host or this computer: live status, logs, a shell in any container, and deleting a pod.",
+    "repo": "https://github.com/VoltiusApp/voltius/releases/download/plugin-kubernetes-v1.0.0",
+    "version": "1.0.0",
+    "hash": "3962ae24ad798322bc9e5561dd7c141922e47007d3d160234025a407b0625218",
+    "permissions": [
+      "sessions:read",
+      "right-panel",
+      "ui",
+      "host:exec"
+    ],
+    "minAppVersion": "0.91.0",
+    "tags": [
+      "kubernetes",
+      "containers"
+    ],
+    "icon": "devicon-plain:kubernetes",
+    "theme": false
+  },
+  {
     "id": "plugin-process-manager",
     "name": "Process Manager",
     "author": "Voltius",
