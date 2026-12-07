@@ -2,6 +2,6 @@
   "id": "signal-navy",
   "name": "Signal Navy",
   "version": "1.0.0",
-  "description": "Deep navy dark theme with a signal-green accent, in the colours of the Termius desktop app.",
+  "description": "Dark navy and silver theme with a signal-green accent.",
   "permissions": ["themes"]
 }
