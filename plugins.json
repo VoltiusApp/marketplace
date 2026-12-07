@@ -5,8 +5,8 @@
     "author": "voltius",
     "description": "Deep navy dark theme with green accents.",
     "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/navy-green",
-    "version": "1.0.0",
-    "hash": "89df8d83fb7e6f569bf58ca8ff89c175039eee356910747036493eea161eb6a1",
+    "version": "1.1.0",
+    "hash": "45120ef34f25578bae32ec44fee188ca4fbc6adfc7364954cbf206d162a43c57",
     "permissions": [
       "themes"
     ],
@@ -14,21 +14,23 @@
       "ui": {
         "bgTerminal": "#141729",
         "accent": "#21b568",
-        "tabActiveText": "#21b568",
+        "tabActiveText": "#ffffff",
         "statusConnected": "#21b568"
       },
       "terminal": {
         "background": "#141729",
-        "foreground": "#21a646",
-        "green": "#21b568",
+        "foreground": "#21b568",
+        "green": "#00cc74",
         "blue": "#4d9de0",
-        "yellow": "#eca843",
-        "cyan": "#2091d5"
+        "yellow": "#eca855",
+        "cyan": "#3bc1d1"
       }
     },
     "tags": [
       "theme",
-      "dark"
+      "dark",
+      "navy",
+      "green"
     ],
     "theme": true
   },
@@ -353,41 +355,6 @@
       "light",
       "dark",
       "pastel"
-    ],
-    "theme": true
-  },
-  {
-    "id": "signal-navy",
-    "name": "Signal Navy",
-    "author": "Musiker15",
-    "description": "Dark navy and silver theme with a signal-green accent.",
-    "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/signal-navy",
-    "version": "1.0.0",
-    "hash": "14892aa757c80dd94112f332c997e372ef9f6571d1e1c706ef8fe3b4e5109c61",
-    "permissions": [
-      "themes"
-    ],
-    "preview": {
-      "ui": {
-        "bgTerminal": "#141729",
-        "accent": "#00cc74",
-        "tabActiveText": "#ffffff",
-        "statusConnected": "#00cc74"
-      },
-      "terminal": {
-        "background": "#141729",
-        "foreground": "#21b568",
-        "green": "#008463",
-        "blue": "#08639f",
-        "yellow": "#eca855",
-        "cyan": "#2091f6"
-      }
-    },
-    "tags": [
-      "theme",
-      "dark",
-      "navy",
-      "green"
     ],
     "theme": true
   }
