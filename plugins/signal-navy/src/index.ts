@@ -1,9 +1,5 @@
 // Standalone marketplace plugin, types inlined, no runtime deps on host internals.
 // Build: npm run build  →  dist/index.js
-//
-// Every colour is taken from Termius 10.4.1: the UI tokens from its stylesheet
-// (`.termius-dark-theme` and the navy/silver palette), the 16 ANSI colours from its
-// "Termius Dark" terminal theme.
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export default function register(api: any): (() => void) | void {
