@@ -1,0 +1,7 @@
+{
+  "id": "signal-navy",
+  "name": "Signal Navy",
+  "version": "1.0.0",
+  "description": "Dark navy and silver theme with a signal-green accent.",
+  "permissions": ["themes"]
+}

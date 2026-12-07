@@ -355,5 +355,40 @@
       "pastel"
     ],
     "theme": true
+  },
+  {
+    "id": "signal-navy",
+    "name": "Signal Navy",
+    "author": "Musiker15",
+    "description": "Dark navy and silver theme with a signal-green accent.",
+    "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/signal-navy",
+    "version": "1.0.0",
+    "hash": "14892aa757c80dd94112f332c997e372ef9f6571d1e1c706ef8fe3b4e5109c61",
+    "permissions": [
+      "themes"
+    ],
+    "preview": {
+      "ui": {
+        "bgTerminal": "#141729",
+        "accent": "#00cc74",
+        "tabActiveText": "#ffffff",
+        "statusConnected": "#00cc74"
+      },
+      "terminal": {
+        "background": "#141729",
+        "foreground": "#21b568",
+        "green": "#008463",
+        "blue": "#08639f",
+        "yellow": "#eca855",
+        "cyan": "#2091f6"
+      }
+    },
+    "tags": [
+      "theme",
+      "dark",
+      "navy",
+      "green"
+    ],
+    "theme": true
   }
 ]
