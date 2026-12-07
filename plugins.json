@@ -35,39 +35,6 @@
     "theme": true
   },
   {
-    "id": "emerald-night",
-    "name": "Emerald Night",
-    "author": "Auhrus",
-    "description": "Dark theme in deep blue and emerald green.",
-    "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/emerald-night",
-    "version": "1.0.0",
-    "hash": "366ada85743ef9b1ac2ddf877d79d7147dc21cb5ff1638eceb8778f2a6043b15",
-    "permissions": [
-      "themes"
-    ],
-    "preview": {
-      "ui": {
-        "bgTerminal": "#141729",
-        "accent": "#4e97de",
-        "tabActiveText": "#23b568",
-        "statusConnected": "#22C55E"
-      },
-      "terminal": {
-        "background": "#141729",
-        "foreground": "#21b568",
-        "green": "#22c55e",
-        "blue": "#3b82f6",
-        "yellow": "#eab308",
-        "cyan": "#06b6d4"
-      }
-    },
-    "tags": [
-      "theme",
-      "dark"
-    ],
-    "theme": true
-  },
-  {
     "id": "plugin-ssh-config",
     "name": "SSH Config Sync",
     "author": "Voltius",
