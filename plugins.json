@@ -35,6 +35,42 @@
     "theme": true
   },
   {
+    "id": "graphite",
+    "name": "Graphite",
+    "author": "manuelebeh",
+    "description": "Neutral graphite dark and light themes with a calm blue accent.",
+    "repo": "https://raw.githubusercontent.com/voltiusApp/marketplace/main/plugins/graphite",
+    "version": "1.0.0",
+    "hash": "d4c0b608131621aa18a45807a8bc27ca9e94cd273f599e329eb417524cad200f",
+    "permissions": [
+      "themes"
+    ],
+    "preview": {
+      "ui": {
+        "bgTerminal": "#0e1014",
+        "accent": "#5b9cf5",
+        "tabActiveText": "#9cc2fa",
+        "statusConnected": "#34c77b"
+      },
+      "terminal": {
+        "background": "#0e1014",
+        "foreground": "#d5d9e0",
+        "green": "#22c55e",
+        "blue": "#3b82f6",
+        "yellow": "#eab308",
+        "cyan": "#06b6d4"
+      }
+    },
+    "tags": [
+      "theme",
+      "dark",
+      "light",
+      "graphite",
+      "blue"
+    ],
+    "theme": true
+  },
+  {
     "id": "plugin-ssh-config",
     "name": "SSH Config Sync",
     "author": "Voltius",

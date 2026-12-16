@@ -1,0 +1,7 @@
+{
+  "id": "graphite",
+  "name": "Graphite",
+  "version": "1.0.0",
+  "description": "Neutral graphite dark and light themes with a calm blue accent.",
+  "permissions": ["themes"]
+}
