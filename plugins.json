@@ -360,5 +360,33 @@
       "pastel"
     ],
     "theme": true
+  },
+  {
+    "id": "voltius-sftp-tab",
+    "name": "Local SFTP Tab",
+    "author": "wljince007",
+    "description": "Open a local sftp client tab for the current SSH session — from the context menu or a shortcut — with editable per-platform launch templates.",
+    "repo": "https://github.com/wljince007/voltius-sftp-tab/releases/download/v1.0.0",
+    "version": "1.0.0",
+    "hash": "37b40b84cad52bd0eeb90249174f418a21d1ea658de691d666839fcad74c76a4",
+    "permissions": [
+      "ui",
+      "ui-contributions",
+      "storage",
+      "notifications",
+      "local:exec",
+      "local:key",
+      "settings-page",
+      "sessions:read",
+      "connections:read"
+    ],
+    "desktopOnly": true,
+    "minAppVersion": "0.99.0",
+    "tags": [
+      "sftp",
+      "ssh"
+    ],
+    "icon": "lucide:folder-open",
+    "theme": false
   }
 ]
