@@ -1,31 +1,39 @@
-# Voltius Plugin Marketplace
+# Voltius Marketplace
 
-The official plugin registry for [Voltius](https://github.com/voltiusApp/voltius) — Open-Source SSH & SFTP Client built with Tauri, React, and Rust.
+[![Typecheck](https://github.com/VoltiusApp/marketplace/actions/workflows/typecheck.yml/badge.svg?branch=main)](https://github.com/VoltiusApp/marketplace/actions/workflows/typecheck.yml)
+[![Plugin hashes](https://github.com/VoltiusApp/marketplace/actions/workflows/verify-hashes.yml/badge.svg?branch=main)](https://github.com/VoltiusApp/marketplace/actions/workflows/verify-hashes.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Documentation](https://img.shields.io/badge/docs-docs.voltius.app-06b6d4)](https://docs.voltius.app/plugins/)
 
-## For users
+The plugins, themes and community snippets you can install in [Voltius](https://github.com/VoltiusApp/voltius).
 
-Browse and install plugins directly from the **Settings → Plugins → Browse** tab in Voltius. No account required.
+You don't need an account or anything from this repository to use them. In the app, open **Settings → Plugins → Browse** for plugins and themes. Community snippets are on the **Snippets** page, in the **Community** tab.
 
-> **Trust model.** A plugin runs with the app's full privileges — Voltius does not sandbox it, the same as a browser or editor extension. A listing here means the submission was reviewed, but installing a plugin is a trust decision. Install ones whose source you trust; the permissions a plugin declares are shown before you install.
+> **Only install what you trust.** Plugins run with the app's full privileges and without a sandbox, like browser or editor extensions. Every entry here was reviewed, and the app shows a plugin's permissions before you install it, but the decision is yours.
 
-## For plugin authors
+## Quick start for authors
 
-The full developer guide — quickstart, `PluginAPI` reference, permissions, and publishing — lives in the Voltius docs:
+Add your entry to [`plugins.json`](plugins.json), or a file in `snippets/entries/`, then run the script for it and open a pull request:
 
-**[docs.voltius.app/plugins/developing](https://docs.voltius.app/plugins/developing)**
+```sh
+node scripts/stamp-hashes.mjs     # plugins: fills in hash and permissions
+node scripts/build-snippets.mjs   # snippets: rebuilds snippets.json
+```
 
-To submit a plugin, open a PR adding your entry to [`plugins.json`](plugins.json). See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry schema and the [publishing guide](https://docs.voltius.app/plugins/developing#publishing) for review criteria. Before submitting, run `node scripts/stamp-hashes.mjs` to bind a content hash to your entry so installs are integrity-verified (CI enforces it).
+## Documentation
 
-Because plugins are trusted code and run without a runtime sandbox, review is the security boundary — declared permissions must match what the code actually uses, and there must be no deceptive or malicious behavior.
+| For | Page | What it covers |
+|---|---|---|
+| Users | [Plugins in Voltius](https://docs.voltius.app/plugins/) | Installing, updating and adding other sources |
+| Plugin authors | [Developer guide](https://docs.voltius.app/plugins/developing/) | Writing, testing and publishing a plugin |
+| | [Plugin entries](docs/plugins.md) | Fields in `plugins.json`, permissions, naming and review |
+| Snippet authors | [Snippet entries](docs/snippets.md) | Format, platforms, variables and review |
+| Contributors | [Development](docs/development.md) | Repository layout, building and testing the plugins hosted here |
 
-## Repository layout
+## Help and contributing
 
-- `plugins.json`, `snippets.json` — the catalogues the app fetches. Their paths are fixed.
-- `plugins/<name>/` — source and built bundle of each plugin hosted in this repo.
-- `shared/` — code shared by several plugins (bundled into each, never served on its own).
-- `snippets/entries/` — one file per snippet entry, built into `snippets.json`.
-- `scripts/` — catalogue tooling (`stamp-hashes.mjs`, `build-snippets.mjs`, `check-externals.mjs`).
+Report a broken plugin or snippet in the [issue tracker](https://github.com/VoltiusApp/marketplace/issues). If one looks malicious, email the address in [SECURITY.md](SECURITY.md) instead. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to submit something.
 
-## Contributing
+## License
 
-The simplest contribution is adding your plugin to `plugins.json` via a PR. See [CONTRIBUTING.md](CONTRIBUTING.md).
+[MIT](LICENSE). Plugins hosted elsewhere have their own licenses.
