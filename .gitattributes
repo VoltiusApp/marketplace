@@ -1,0 +1,2 @@
+# The app checks the SHA-256 of the served bundles, so every checkout needs the same bytes.
+* text=auto eol=lf

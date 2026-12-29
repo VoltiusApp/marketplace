@@ -1,5 +1,5 @@
 // Standalone marketplace plugin — types inlined, no runtime deps on host internals.
-// Build: npm run build  →  dist/index.js
+// Build: npm run build  →  index.js
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export default function register(api: any): (() => void) | void {
