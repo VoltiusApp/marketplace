@@ -19,7 +19,7 @@ describe("auth helpers", () => {
 
 describe("GET /v1/* auth gate", () => {
   beforeAll(() => {
-    // vitest-pool-workers provides env from wrangler; inject test secret
+    // vitest-plugin provides env from wrangler; inject test secret
     (env as Env).SYNC_TOKEN = "test-sync-token";
   });
 
