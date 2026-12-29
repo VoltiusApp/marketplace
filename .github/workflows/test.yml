@@ -24,6 +24,8 @@ jobs:
             plugins/cloudflare-sync/worker/package-lock.json
       - run: npm ci
       - run: npm test --workspaces --if-present
+      - name: Test S3 Sync against MinIO
+        run: npm run test:minio -w plugins/s3-sync
       - name: Compare the served bundles with their source
         run: node scripts/check-bundles.mjs
       - name: Check that the bundles import only what the app provides
