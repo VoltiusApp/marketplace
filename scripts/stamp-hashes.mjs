@@ -74,6 +74,11 @@ async function computeHash(entry) {
   return sha256Hex(await readEntryFile(entry, "index.js"));
 }
 
+/** The sha256 of an entry's voltius.css. Only entries that list a cssHash have one, others get null. */
+async function computeCssHash(entry) {
+  return entry.cssHash === undefined ? null : sha256Hex(await readEntryFile(entry, "voltius.css"));
+}
+
 /** The permissions array and desktopOnly flag declared by an entry's manifest.json. */
 async function computeManifestStamps(entry) {
   const text = (await readEntryFile(entry, "manifest.json")).toString("utf8");
@@ -156,6 +161,7 @@ async function main() {
   const failures = [];
   for (const entry of catalog) {
     const actual = await computeHash(entry);
+    const cssHash = await computeCssHash(entry);
     const { permissions: actualPerms, desktopOnly } = await computeManifestStamps(entry);
     const generatedPreview = await generatePreview(entry);
     const preview = generatedPreview ?? entry.preview ?? null;
@@ -166,6 +172,9 @@ async function main() {
       if (!declared) failures.push(`${entry.id}: missing hash (expected ${actual})`);
       else if (declared !== actual)
         failures.push(`${entry.id}: hash mismatch (declared ${declared}, actual ${actual})`);
+
+      if (cssHash !== null && entry.cssHash !== cssHash)
+        failures.push(`${entry.id}: cssHash mismatch (declared ${entry.cssHash}, actual ${cssHash})`);
 
       const declaredPerms = entry.permissions;
       if (!Array.isArray(declaredPerms))
@@ -189,7 +198,7 @@ async function main() {
       if (failures.length === before) console.log(`${entry.id}: OK ${actual}`);
     } else {
       console.log(`${entry.id}: ${actual} ${JSON.stringify(actualPerms)}`);
-      stamped.push(withStamps(entry, { hash: actual, permissions: actualPerms, desktopOnly: desktopOnly || null, preview }));
+      stamped.push(withStamps(entry, { hash: actual, cssHash, permissions: actualPerms, desktopOnly: desktopOnly || null, preview }));
     }
   }
 

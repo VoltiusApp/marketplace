@@ -1,0 +1,25 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories: ["/", "/plugins/cloudflare-sync/worker"]
+    schedule:
+      interval: monthly
+    ignore:
+      # Each plugin pins the types of the oldest app version it supports.
+      - dependency-name: "@voltius/plugin-types"
+      # These end up in the bundles or change how they are built, which means a new hash and an
+      # update for every user. Raise them together with a new plugin version.
+      - dependency-name: esbuild
+      - dependency-name: "@tauri-apps/*"
+    groups:
+      npm:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
