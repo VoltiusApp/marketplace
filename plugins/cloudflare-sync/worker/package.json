@@ -16,19 +16,15 @@
     "deploy:easy": "npm run setup:buckets && npm run deploy && npm run secret:token"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.22.0",
+    "@cloudflare/vitest-plugin": "^1.13.2",
     "@cloudflare/workers-types": "^5.20260915.1",
     "typescript": "^5.9.3",
     "vitest": "~4.1.12",
-    "wrangler": "^4.132.0"
+    "wrangler": "^4.177.0"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/VoltiusApp/marketplace.git",
     "directory": "plugins/cloudflare-sync/worker"
-  },
-  "overrides": {
-    "sharp": "^0.35.5",
-    "undici": "^7.29.1"
   }
 }
