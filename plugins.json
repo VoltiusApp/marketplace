@@ -366,9 +366,9 @@
     "name": "Local SFTP Tab",
     "author": "wljince007",
     "description": "Open a local sftp client tab for the current SSH session — from the context menu or a shortcut — with editable per-platform launch templates and the connection's key passed to sftp.",
-    "repo": "https://github.com/wljince007/voltius-sftp-tab/releases/download/v1.0.2",
-    "version": "1.0.2",
-    "hash": "f699e3e46a5aa343700de13449ebd7a8a0ee9f5df1012b9109b72148c369839e",
+    "repo": "https://github.com/wljince007/voltius-sftp-tab/releases/download/v1.0.3",
+    "version": "1.0.3",
+    "hash": "5621a16fc6bc9968acc4163ef9f9c1ae42f8e35f4e0d2fc4c1e444ab4807eb3d",
     "permissions": [
       "ui",
       "ui-contributions",
