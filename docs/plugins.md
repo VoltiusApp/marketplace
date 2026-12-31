@@ -14,7 +14,7 @@ This page describes the entries in [`plugins.json`](../plugins.json) and what re
 | `version` | yes | Semver, the same as in `manifest.json` |
 | `hash` | written by the script | SHA-256 of the served `index.js`, see [Integrity](#integrity). From other sources, a plugin without it installs as **Unverified**. |
 | `permissions` | written by the script | The permissions in the served `manifest.json`, see [Permissions](#permissions) |
-| `desktopOnly` | written by the script | `true` if `manifest.json` sets it. The theme picker greys such themes out on Android. |
+| `desktopOnly` | written by the script | `true` if `manifest.json` sets it. From version 0.101.0 on, the app refuses to install such plugins on Android and iOS. |
 | `cssHash` | only with a stylesheet | SHA-256 of the served `voltius.css`. Add it yourself. Without it, the app doesn't load the stylesheet and the plugin has no styles. |
 | `minAppVersion` | no | Oldest app version the plugin runs on. Older versions refuse to install it. |
 | `tags` | yes | Array of strings for search and filters |
